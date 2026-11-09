@@ -1,0 +1,1 @@
+BackgroundHome.jpg is included and connected to the homepage. Extract into ~/projects/cape-painting and refresh localhost:8085 with Ctrl+F5.

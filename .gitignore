@@ -1,0 +1,8 @@
+*.zip
+*.before-pty
+*.bak
+*.tmp
+*.log
+
+ assets/Cape_Painting_Charcoal_Ready.zip
+ assets/INSTALL-UPDATE.txt
