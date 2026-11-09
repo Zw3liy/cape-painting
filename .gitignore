@@ -1,8 +1,9 @@
 *.zip
-*.before-pty
 *.bak
-*.tmp
-*.log
+*.before-pty
+*:Zone.Identifier
 
- assets/Cape_Painting_Charcoal_Ready.zip
- assets/INSTALL-UPDATE.txt
+assets/Cape_Painting_Charcoal_Ready.zip
+assets/INSTALL-UPDATE.txt
+assets/README.md
+assets/configure-domain.py
